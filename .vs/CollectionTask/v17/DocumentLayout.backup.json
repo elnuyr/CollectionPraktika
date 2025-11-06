@@ -1,0 +1,130 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\source\\repos\\CollectionTask\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{36B6B057-06C4-4973-A52C-2B96E8AE6C98}|CollectionTask\\CollectionTask.csproj|c:\\users\\user\\source\\repos\\collectiontask\\collectiontask\\services\\customerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36B6B057-06C4-4973-A52C-2B96E8AE6C98}|CollectionTask\\CollectionTask.csproj|solutionrelative:collectiontask\\services\\customerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36B6B057-06C4-4973-A52C-2B96E8AE6C98}|CollectionTask\\CollectionTask.csproj|c:\\users\\user\\source\\repos\\collectiontask\\collectiontask\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36B6B057-06C4-4973-A52C-2B96E8AE6C98}|CollectionTask\\CollectionTask.csproj|solutionrelative:collectiontask\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36B6B057-06C4-4973-A52C-2B96E8AE6C98}|CollectionTask\\CollectionTask.csproj|c:\\users\\user\\source\\repos\\collectiontask\\collectiontask\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36B6B057-06C4-4973-A52C-2B96E8AE6C98}|CollectionTask\\CollectionTask.csproj|solutionrelative:collectiontask\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36B6B057-06C4-4973-A52C-2B96E8AE6C98}|CollectionTask\\CollectionTask.csproj|c:\\users\\user\\source\\repos\\collectiontask\\collectiontask\\helpers\\exceptions\\notfoundexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36B6B057-06C4-4973-A52C-2B96E8AE6C98}|CollectionTask\\CollectionTask.csproj|solutionrelative:collectiontask\\helpers\\exceptions\\notfoundexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36B6B057-06C4-4973-A52C-2B96E8AE6C98}|CollectionTask\\CollectionTask.csproj|c:\\users\\user\\source\\repos\\collectiontask\\collectiontask\\services\\interfaces\\icustomerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36B6B057-06C4-4973-A52C-2B96E8AE6C98}|CollectionTask\\CollectionTask.csproj|solutionrelative:collectiontask\\services\\interfaces\\icustomerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36B6B057-06C4-4973-A52C-2B96E8AE6C98}|CollectionTask\\CollectionTask.csproj|c:\\users\\user\\source\\repos\\collectiontask\\collectiontask\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36B6B057-06C4-4973-A52C-2B96E8AE6C98}|CollectionTask\\CollectionTask.csproj|solutionrelative:collectiontask\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "NotFoundException.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\CollectionTask\\CollectionTask\\Helpers\\Exceptions\\NotFoundException.cs",
+              "RelativeDocumentMoniker": "CollectionTask\\Helpers\\Exceptions\\NotFoundException.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\CollectionTask\\CollectionTask\\Helpers\\Exceptions\\NotFoundException.cs",
+              "RelativeToolTip": "CollectionTask\\Helpers\\Exceptions\\NotFoundException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T11:05:37.953Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CustomerService.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\CollectionTask\\CollectionTask\\Services\\CustomerService.cs",
+              "RelativeDocumentMoniker": "CollectionTask\\Services\\CustomerService.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\CollectionTask\\CollectionTask\\Services\\CustomerService.cs*",
+              "RelativeToolTip": "CollectionTask\\Services\\CustomerService.cs*",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAWwBkAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T10:59:44.725Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ICustomerService.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\CollectionTask\\CollectionTask\\Services\\Interfaces\\ICustomerService.cs",
+              "RelativeDocumentMoniker": "CollectionTask\\Services\\Interfaces\\ICustomerService.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\CollectionTask\\CollectionTask\\Services\\Interfaces\\ICustomerService.cs",
+              "RelativeToolTip": "CollectionTask\\Services\\Interfaces\\ICustomerService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T10:58:05.998Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\CollectionTask\\CollectionTask\\Models\\Customer.cs",
+              "RelativeDocumentMoniker": "CollectionTask\\Models\\Customer.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\CollectionTask\\CollectionTask\\Models\\Customer.cs",
+              "RelativeToolTip": "CollectionTask\\Models\\Customer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T10:50:00.756Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\CollectionTask\\CollectionTask\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "CollectionTask\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\CollectionTask\\CollectionTask\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "CollectionTask\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T10:49:55.948Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\CollectionTask\\CollectionTask\\Program.cs",
+              "RelativeDocumentMoniker": "CollectionTask\\Program.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\CollectionTask\\CollectionTask\\Program.cs",
+              "RelativeToolTip": "CollectionTask\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T10:33:50.235Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

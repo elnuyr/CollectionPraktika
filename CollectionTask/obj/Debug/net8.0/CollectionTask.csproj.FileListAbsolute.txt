@@ -1,0 +1,14 @@
+C:\Users\User\source\repos\CollectionTask\CollectionTask\bin\Debug\net8.0\CollectionTask.exe
+C:\Users\User\source\repos\CollectionTask\CollectionTask\bin\Debug\net8.0\CollectionTask.deps.json
+C:\Users\User\source\repos\CollectionTask\CollectionTask\bin\Debug\net8.0\CollectionTask.runtimeconfig.json
+C:\Users\User\source\repos\CollectionTask\CollectionTask\bin\Debug\net8.0\CollectionTask.dll
+C:\Users\User\source\repos\CollectionTask\CollectionTask\bin\Debug\net8.0\CollectionTask.pdb
+C:\Users\User\source\repos\CollectionTask\CollectionTask\obj\Debug\net8.0\CollectionTask.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\source\repos\CollectionTask\CollectionTask\obj\Debug\net8.0\CollectionTask.AssemblyInfoInputs.cache
+C:\Users\User\source\repos\CollectionTask\CollectionTask\obj\Debug\net8.0\CollectionTask.AssemblyInfo.cs
+C:\Users\User\source\repos\CollectionTask\CollectionTask\obj\Debug\net8.0\CollectionTask.csproj.CoreCompileInputs.cache
+C:\Users\User\source\repos\CollectionTask\CollectionTask\obj\Debug\net8.0\CollectionTask.dll
+C:\Users\User\source\repos\CollectionTask\CollectionTask\obj\Debug\net8.0\refint\CollectionTask.dll
+C:\Users\User\source\repos\CollectionTask\CollectionTask\obj\Debug\net8.0\CollectionTask.pdb
+C:\Users\User\source\repos\CollectionTask\CollectionTask\obj\Debug\net8.0\CollectionTask.genruntimeconfig.cache
+C:\Users\User\source\repos\CollectionTask\CollectionTask\obj\Debug\net8.0\ref\CollectionTask.dll
